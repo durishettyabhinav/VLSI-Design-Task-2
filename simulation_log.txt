@@ -1,0 +1,23 @@
+VCD info: dumpfile sim/gated_and.vcd opened for output.
+PASS T01 r=0 e=0 a=0 b=0 exp=0 obs=0
+PASS T02 r=0 e=0 a=0 b=1 exp=0 obs=0
+PASS T03 r=0 e=0 a=1 b=0 exp=0 obs=0
+PASS T04 r=0 e=0 a=1 b=1 exp=0 obs=0
+PASS T05 r=0 e=1 a=0 b=0 exp=0 obs=0
+PASS T06 r=0 e=1 a=0 b=1 exp=0 obs=0
+PASS T07 r=0 e=1 a=1 b=0 exp=0 obs=0
+PASS T08 r=0 e=1 a=1 b=1 exp=1 obs=1
+PASS T09 r=1 e=0 a=0 b=0 exp=0 obs=0
+PASS T10 r=1 e=0 a=0 b=1 exp=0 obs=0
+PASS T11 r=1 e=0 a=1 b=0 exp=0 obs=0
+PASS T12 r=1 e=0 a=1 b=1 exp=0 obs=0
+PASS T13 r=1 e=1 a=0 b=0 exp=0 obs=0
+PASS T14 r=1 e=1 a=0 b=1 exp=0 obs=0
+PASS T15 r=1 e=1 a=1 b=0 exp=0 obs=0
+PASS T16 r=1 e=1 a=1 b=1 exp=0 obs=0
+V1 normal            exp=1 obs=1
+V2 missing input_b   exp=x obs=x
+V3 reset+enable      exp=0 obs=0
+V4 reset=x enable=0  exp=0 obs=0
+SUMMARY: 16/16 CSV records passed, 0 failed
+tb/tb_gated_and.v:39: $finish called at 100000 (1ps)

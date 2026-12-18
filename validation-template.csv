@@ -1,0 +1,6 @@
+test_id,test_type,inputs (reset,enable,a,b),expected_result,observed_result,status,evidence
+V1,Normal case,"0,1,1,1",y=1,y=1,PASS,sim/simulation_log.txt (line V1; also CSV record T08)
+V2,Empty/missing input (input_b undriven Z),"0,1,1,z",y=x (unknown - not silently replaced),y=x,PASS,sim/simulation_log.txt (line V2)
+V3,Documented constraint violated (reset and enable both high),"1,1,1,1",y=0 (reset has priority),y=0,PASS,sim/simulation_log.txt (line V3; also CSV record T16)
+V4,Unknown reset masked by enable=0,"x,0,1,1",y=0,y=0,PASS,sim/simulation_log.txt (line V4)
+T01-T16,Full practice-data.csv regression,see input/practice-data.csv,expected_output column,identical to expected,PASS (16/16),sim/simulation_log.txt (SUMMARY line)
